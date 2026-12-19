@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelLab</string>
+    <string name="default_canvas_text">New Text</string>
+    <string name="tab_presets">Presets</string>
+    <string name="tab_text">Text</string>
+    <string name="tab_objects">Elements</string>
+    <string name="tab_background">Canvas</string>
+    <string name="tab_effects">Effects</string>
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_quotes">Quotes</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_grid">Grid</string>
+    <string name="action_layers">Layers</string>
+    <string name="action_more">More options</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_duplicate">Copy</string>
+    <string name="action_export">Export Image</string>
+    <string name="action_save_project">Save as Project</string>
+    <string name="action_new_project">New Canvas</string>
+    <string name="action_image_size">Image Size</string>
+    <string name="action_my_projects">My Projects</string>
+    <string name="action_about">About</string>
+    <string name="label_width">Width</string>
+    <string name="label_height">Height</string>
+    <string name="label_format">Format</string>
+    <string name="label_quality">Quality</string>
+    <string name="label_save_gallery">Save to Gallery</string>
+    <string name="msg_image_saved">Image saved to Gallery</string>
+    <string name="msg_image_save_failed">Could not save image</string>
+    <string name="msg_project_saved">Project saved</string>
+    <string name="msg_no_projects">No saved projects yet</string>
+    <string name="msg_no_layers">Canvas is empty. Tap + to add text, shapes, or images.</string>
+</resources>
